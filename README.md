@@ -19,7 +19,7 @@ Get your week back from email, follow-ups and reports. Noettic sets up AI agents
 
 ## How I build
 
-I write in TypeScript and Next.js, keep the data in Supabase and ship on Vercel. Claude and Codex help me write the code, and Grok Bot agents help run things day to day. In everything I ship, agents do the drafting and a person gives the final yes.
+I write in TypeScript and Next.js, keep the data in Supabase and ship on Vercel. Grok Bot agents help me come up with ideas, research the market and build new products, then help run them day to day. Claude and Codex help me write the code. In everything I ship, agents do the drafting and a person gives the final yes.
 
 ## Work with me
 
