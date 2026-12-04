@@ -10,11 +10,11 @@ Get your week back from email, follow-ups and reports. Noettic sets up AI agents
 
 | | What you get |
 |---|---|
-| **[Second&nbsp;Unit](https://secondunitagents.com)** | Wake up to the replies, follow-ups and paperwork already drafted. A small crew of AI agents, one job each, set up around how you work. |
-| **[Joplin](https://joplin.ai)** | Marketing that gets done every week, even when you're busy. A team of AI agents plans your week and writes guides, posts, email and PR around your goal. From $49 a month, by invite. |
-| **[RepoPlays](https://repoplays.com)** | Turn open-source GitHub projects into a service business. Each playbook covers who to contact, what to send and what to charge. |
-| **[AI1000](https://ai1000.co)** | Know what an AI tool costs your whole team, and whether it trains on your data, before you sign up. 1,000 tools across 72 categories, each scored out of 100. Free. |
-| **[OneLink](https://onelinkin.bio)** | One link-in-bio page that adds each new post from your newsletter, blog or YouTube channel by itself. 28 designs. |
+| **[Second&nbsp;Unit](https://secondunitagents.com)** | Wake up to the replies, follow-ups and paperwork already drafted. A small crew of AI agents, one job each, set up around how you&nbsp;work. |
+| **[Joplin](https://joplin.ai)** | Marketing that gets done every week, even when you're busy. A team of AI agents plans your week and writes guides, posts, email and PR around your goal. From $49 a month, by&nbsp;invite. |
+| **[RepoPlays](https://repoplays.com)** | Turn open-source GitHub projects into a service business. Each playbook covers who to contact, what to send and what to&nbsp;charge. |
+| **[AI1000](https://ai1000.co)** | Know what an AI tool costs your whole team, and whether it trains on your data, before you sign up. 1,000 tools across 72 categories, each scored out of 100.&nbsp;Free. |
+| **[OneLink](https://onelinkin.bio)** | One link-in-bio page that adds each new post from your newsletter, blog or YouTube channel by itself. 28&nbsp;designs. |
 
 ## How I build
 
