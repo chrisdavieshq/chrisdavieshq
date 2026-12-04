@@ -15,6 +15,7 @@ Get your week back from email, follow-ups and reports. Noettic sets up AI agents
 | **[RepoPlays](https://repoplays.com)** | Turn open-source GitHub projects into a service business. Each playbook covers who to contact, what to send and what to&nbsp;charge. |
 | **[AI1000](https://ai1000.co)** | Know what an AI tool costs your whole team, and whether it trains on your data, before you sign up. 1,000 tools across 72 categories, each scored out of 100.&nbsp;Free. |
 | **[OneLink](https://onelinkin.bio)** | One link-in-bio page that adds each new post from your newsletter, blog or YouTube channel by itself. 28&nbsp;designs. |
+| **[MedSpaWise](https://medspawise.com)** | Know what Botox, filler and HydraFacial cost in LA before you book. Prices from 831 med spas, each linked to the spa's own page and rechecked every&nbsp;week. |
 
 ## How I build
 
